@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+src/WinformTemplateServer/App_Data/
+server-run.*.log
